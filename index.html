@@ -163,6 +163,7 @@ body.on-clients header .navrow { padding-bottom: .8em; }  /* breathing room betw
 @media (min-width: 640px) { .clients ul.logos { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 .clients ul.logos li { padding: 0; text-indent: 0; }
 .clients ul.logos img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; filter: var(--logo-filter, none); }
+.clients ul.logos img.keep-color { filter: none; }
 .info {
   display: grid; grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: 48px clamp(16px, 2.4vw, 32px);
@@ -305,9 +306,12 @@ body.on-info .masthead { display: none; }
       <ul class="logos" aria-label="Selected clients">
         <li><img src="logos/a24.png" alt="A24" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/adidas.png" alt="adidas" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/adobe.png" alt="Adobe" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/amiri.png" alt="Amiri" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/arc-teryx.png" alt="ARC&#x27;TERYX" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/asics.png" alt="ASICS" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/awake.png" alt="Awake" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/born-x-raised.png" alt="Born X Raised" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/brooks-brothers.png" alt="Brooks Brothers" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/calvin-klein.png" alt="Calvin Klein" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/carhartt-wip.png" alt="Carhartt WIP" loading="lazy" decoding="async" width="600" height="300"></li>
@@ -315,27 +319,48 @@ body.on-info .masthead { display: none; }
         <li><img src="logos/diesel.png" alt="Diesel" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/dior.png" alt="Dior" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/dsm-dover-street-market.png" alt="DSM" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/equinox-hotels.png" alt="Equinox Hotels" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/evisu.png" alt="Evisu" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/fanatics.png" alt="Fanatics" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/fifa.png" alt="FIFA" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/gagosian.png" alt="Gagosian" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/google.png" alt="Google" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/gx1000.png" alt="GX1000" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img class="keep-color" src="logos/heron-preston.png" alt="Heron Preston" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/homerun.png" alt="Homerun" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/kith.png" alt="Kith" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/knoll.png" alt="Knoll" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/levi-s.png" alt="Levi&#x27;s" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/lululemon.png" alt="Lululemon" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/mademe.png" alt="MadeMe" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/marc-jacobs.png" alt="Marc Jacobs" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/michael-kors.png" alt="Michael Kors" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/microsoft.png" alt="Microsoft" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/nada-new-art-dealers-alliance.png" alt="NADA" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/netflix.png" alt="Netflix" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/new-balance.png" alt="New Balance" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/new-museum.png" alt="New Museum" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/new-york-times.png" alt="New York Times" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/new-yorker.png" alt="New Yorker" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/newlab.png" alt="Newlab" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/nike.png" alt="Nike" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/noah-ny.png" alt="Noah NY" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/nyc-city-of-new-york.png" alt="City of New York" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/paul-smith.png" alt="Paul Smith" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/pglang.png" alt="pgLang" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/philadelphia-76ers.png" alt="Philadelphia 76ers" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/pilgrim-surf.png" alt="Pilgrim Surf" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/prophet-strategy-consulting.png" alt="Prophet Strategy Consulting" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/red-bull.png" alt="Red Bull" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/sky-high-farm.png" alt="Sky High Farm" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/sonos.png" alt="Sonos" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/starbucks.png" alt="Starbucks" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/stp-serving-the-people.png" alt="STP" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/supreme.png" alt="Supreme" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/tom-sachs.png" alt="Tom Sachs" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/topo-chico.png" alt="Topo Chico" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/tory-burch.png" alt="Tory Burch" loading="lazy" decoding="async" width="600" height="300"></li>
+        <li><img src="logos/toyota-motor.png" alt="Toyota Motor" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/w-k-wieden-kennedy.png" alt="W+K" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/yeezy.png" alt="Yeezy" loading="lazy" decoding="async" width="600" height="300"></li>
         <li><img src="logos/david-zwirner.png" alt="David Zwirner" loading="lazy" decoding="async" width="600" height="300"></li>
